@@ -1,0 +1,7 @@
+nome;altura;peso;imc
+Ana Lima;1.65;58.00;21.30
+Bruno Souza;1.80;95.00;29.32
+Carla Mendes;1.58;45.00;18.03
+Diego Ferreira;1.72;110.00;37.19
+Eduarda Costa;1.68;70.00;24.80
+Felipe Rocha;1.90;130.00;36.01
